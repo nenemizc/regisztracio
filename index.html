@@ -7,7 +7,36 @@
     <title>Egres Marcell</title>
   </head>
   <body>
-    <div id="app"></div>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6">
+          <div class="card-body">
+            <h2 class="card-title">Regisztráció</h2>
+            <form id="register">
+              <div>
+                <label for="name">Név</label>
+                <input id="name" type="text" required>
+              </div>
+              <div>
+                <label for="email">E-mail</label>
+                <input type="email" id="email" required>
+              </div>
+              <div>
+                <label for="password">Jelszó</label>
+                <input type="password" id="password" required>
+              </div>
+              <div>
+                <label for="password">Jelszó megerősítése</label>
+                <input type="password" id="password" required>
+              </div>
+              <button type="submit" class="btn">
+                Regisztráció
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
     <script type="module" src="/src/main.js"></script>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
